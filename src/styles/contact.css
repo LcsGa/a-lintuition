@@ -1,4 +1,5 @@
 #contact {
+  min-block-size: auto;
   background-color: var(--color-graphics);
   color: var(--color-surface);
 
